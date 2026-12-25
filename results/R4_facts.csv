@@ -1,0 +1,11 @@
+key,value
+window_min,10
+window_max,54
+pairs_country_h,820
+etsm_nonpositive,18
+etsm_relw95_med_all,0.4696525619
+etsm_relw95_med_positive,0.4708681722
+target_years,43
+oman_forecasts,50
+lag_n,10194
+lag_countries,147

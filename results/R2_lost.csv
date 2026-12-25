@@ -1,0 +1,13 @@
+method,not_defined_in_plan_sample
+P-damped,0
+P-dlog,0
+B-dlog,0
+P-etsm,0
+P-arima,0
+E-naive,0
+E-damped,0
+E-coh,0
+E-driftm,0
+E-share,0
+E-dlog,0
+E-arima,7

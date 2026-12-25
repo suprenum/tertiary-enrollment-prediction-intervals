@@ -1,0 +1,237 @@
+country_code,iso3,name,area_name
+4,AFG,Afghanistan,Asia
+8,ALB,Albania,Europe
+12,DZA,Algeria,Africa
+16,ASM,American Samoa,Oceania
+20,AND,Andorra,Europe
+24,AGO,Angola,Africa
+28,ATG,Antigua and Barbuda,Latin America and the Caribbean
+31,AZE,Azerbaijan,Asia
+32,ARG,Argentina,Latin America and the Caribbean
+36,AUS,Australia,Oceania
+40,AUT,Austria,Europe
+44,BHS,Bahamas,Latin America and the Caribbean
+48,BHR,Bahrain,Asia
+50,BGD,Bangladesh,Asia
+51,ARM,Armenia,Asia
+52,BRB,Barbados,Latin America and the Caribbean
+56,BEL,Belgium,Europe
+60,BMU,Bermuda,Northern America
+64,BTN,Bhutan,Asia
+68,BOL,Bolivia (Plurinational State of),Latin America and the Caribbean
+70,BIH,Bosnia and Herzegovina,Europe
+72,BWA,Botswana,Africa
+76,BRA,Brazil,Latin America and the Caribbean
+84,BLZ,Belize,Latin America and the Caribbean
+90,SLB,Solomon Islands,Oceania
+92,VGB,British Virgin Islands,Latin America and the Caribbean
+96,BRN,Brunei Darussalam,Asia
+100,BGR,Bulgaria,Europe
+104,MMR,Myanmar,Asia
+108,BDI,Burundi,Africa
+112,BLR,Belarus,Europe
+116,KHM,Cambodia,Asia
+120,CMR,Cameroon,Africa
+124,CAN,Canada,Northern America
+132,CPV,Cabo Verde,Africa
+136,CYM,Cayman Islands,Latin America and the Caribbean
+140,CAF,Central African Republic,Africa
+144,LKA,Sri Lanka,Asia
+148,TCD,Chad,Africa
+152,CHL,Chile,Latin America and the Caribbean
+156,CHN,China,Asia
+158,TWN,"China, Taiwan Province of China",Asia
+170,COL,Colombia,Latin America and the Caribbean
+174,COM,Comoros,Africa
+175,MYT,Mayotte,Africa
+178,COG,Congo,Africa
+180,COD,Democratic Republic of the Congo,Africa
+184,COK,Cook Islands,Oceania
+188,CRI,Costa Rica,Latin America and the Caribbean
+191,HRV,Croatia,Europe
+192,CUB,Cuba,Latin America and the Caribbean
+196,CYP,Cyprus,Asia
+203,CZE,Czechia,Europe
+204,BEN,Benin,Africa
+208,DNK,Denmark,Europe
+212,DMA,Dominica,Latin America and the Caribbean
+214,DOM,Dominican Republic,Latin America and the Caribbean
+218,ECU,Ecuador,Latin America and the Caribbean
+222,SLV,El Salvador,Latin America and the Caribbean
+226,GNQ,Equatorial Guinea,Africa
+231,ETH,Ethiopia,Africa
+232,ERI,Eritrea,Africa
+233,EST,Estonia,Europe
+234,FRO,Faroe Islands,Europe
+238,FLK,Falkland Islands (Malvinas),Latin America and the Caribbean
+242,FJI,Fiji,Oceania
+246,FIN,Finland,Europe
+250,FRA,France,Europe
+254,GUF,French Guiana,Latin America and the Caribbean
+258,PYF,French Polynesia,Oceania
+262,DJI,Djibouti,Africa
+266,GAB,Gabon,Africa
+268,GEO,Georgia,Asia
+270,GMB,Gambia,Africa
+275,PSE,State of Palestine,Asia
+276,DEU,Germany,Europe
+288,GHA,Ghana,Africa
+292,GIB,Gibraltar,Europe
+296,KIR,Kiribati,Oceania
+300,GRC,Greece,Europe
+304,GRL,Greenland,Northern America
+308,GRD,Grenada,Latin America and the Caribbean
+312,GLP,Guadeloupe,Latin America and the Caribbean
+316,GUM,Guam,Oceania
+320,GTM,Guatemala,Latin America and the Caribbean
+324,GIN,Guinea,Africa
+328,GUY,Guyana,Latin America and the Caribbean
+332,HTI,Haiti,Latin America and the Caribbean
+340,HND,Honduras,Latin America and the Caribbean
+344,HKG,"China, Hong Kong SAR",Asia
+348,HUN,Hungary,Europe
+352,ISL,Iceland,Europe
+356,IND,India,Asia
+360,IDN,Indonesia,Asia
+364,IRN,Iran (Islamic Republic of),Asia
+368,IRQ,Iraq,Asia
+372,IRL,Ireland,Europe
+376,ISR,Israel,Asia
+380,ITA,Italy,Europe
+384,CIV,Cote d'Ivoire,Africa
+388,JAM,Jamaica,Latin America and the Caribbean
+392,JPN,Japan,Asia
+398,KAZ,Kazakhstan,Asia
+400,JOR,Jordan,Asia
+404,KEN,Kenya,Africa
+408,PRK,Dem. People's Republic of Korea,Asia
+410,KOR,Republic of Korea,Asia
+412,,Kosovo (under UNSC res. 1244),Europe
+414,KWT,Kuwait,Asia
+417,KGZ,Kyrgyzstan,Asia
+418,LAO,Lao People's Democratic Republic,Asia
+422,LBN,Lebanon,Asia
+426,LSO,Lesotho,Africa
+428,LVA,Latvia,Europe
+430,LBR,Liberia,Africa
+434,LBY,Libya,Africa
+438,LIE,Liechtenstein,Europe
+440,LTU,Lithuania,Europe
+442,LUX,Luxembourg,Europe
+446,MAC,"China, Macao SAR",Asia
+450,MDG,Madagascar,Africa
+454,MWI,Malawi,Africa
+458,MYS,Malaysia,Asia
+462,MDV,Maldives,Asia
+466,MLI,Mali,Africa
+470,MLT,Malta,Europe
+474,MTQ,Martinique,Latin America and the Caribbean
+478,MRT,Mauritania,Africa
+480,MUS,Mauritius,Africa
+484,MEX,Mexico,Latin America and the Caribbean
+492,MCO,Monaco,Europe
+496,MNG,Mongolia,Asia
+498,MDA,Republic of Moldova,Europe
+499,MNE,Montenegro,Europe
+500,MSR,Montserrat,Latin America and the Caribbean
+504,MAR,Morocco,Africa
+508,MOZ,Mozambique,Africa
+512,OMN,Oman,Asia
+516,NAM,Namibia,Africa
+520,NRU,Nauru,Oceania
+524,NPL,Nepal,Asia
+528,NLD,Netherlands,Europe
+531,CUW,Curacao,Latin America and the Caribbean
+533,ABW,Aruba,Latin America and the Caribbean
+534,SXM,Sint Maarten (Dutch part),Latin America and the Caribbean
+535,BES,"Bonaire, Sint Eustatius and Saba",Latin America and the Caribbean
+540,NCL,New Caledonia,Oceania
+548,VUT,Vanuatu,Oceania
+554,NZL,New Zealand,Oceania
+558,NIC,Nicaragua,Latin America and the Caribbean
+562,NER,Niger,Africa
+566,NGA,Nigeria,Africa
+570,NIU,Niue,Oceania
+578,NOR,Norway,Europe
+580,MNP,Northern Mariana Islands,Oceania
+583,FSM,Micronesia (Fed. States of),Oceania
+584,MHL,Marshall Islands,Oceania
+585,PLW,Palau,Oceania
+586,PAK,Pakistan,Asia
+591,PAN,Panama,Latin America and the Caribbean
+598,PNG,Papua New Guinea,Oceania
+600,PRY,Paraguay,Latin America and the Caribbean
+604,PER,Peru,Latin America and the Caribbean
+608,PHL,Philippines,Asia
+616,POL,Poland,Europe
+620,PRT,Portugal,Europe
+624,GNB,Guinea-Bissau,Africa
+626,TLS,Timor-Leste,Asia
+630,PRI,Puerto Rico,Latin America and the Caribbean
+634,QAT,Qatar,Asia
+638,REU,Reunion,Africa
+642,ROU,Romania,Europe
+643,RUS,Russian Federation,Europe
+646,RWA,Rwanda,Africa
+652,BLM,Saint-Barthelemy,Latin America and the Caribbean
+654,SHN,Saint Helena,Africa
+659,KNA,Saint Kitts and Nevis,Latin America and the Caribbean
+660,AIA,Anguilla,Latin America and the Caribbean
+662,LCA,Saint Lucia,Latin America and the Caribbean
+663,MAF,Saint Martin (French part),Latin America and the Caribbean
+666,SPM,Saint Pierre and Miquelon,Northern America
+670,VCT,Saint Vincent and the Grenadines,Latin America and the Caribbean
+674,SMR,San Marino,Europe
+678,STP,Sao Tome and Principe,Africa
+682,SAU,Saudi Arabia,Asia
+686,SEN,Senegal,Africa
+688,SRB,Serbia,Europe
+690,SYC,Seychelles,Africa
+694,SLE,Sierra Leone,Africa
+702,SGP,Singapore,Asia
+703,SVK,Slovakia,Europe
+704,VNM,Viet Nam,Asia
+705,SVN,Slovenia,Europe
+706,SOM,Somalia,Africa
+710,ZAF,South Africa,Africa
+716,ZWE,Zimbabwe,Africa
+724,ESP,Spain,Europe
+728,SSD,South Sudan,Africa
+729,SDN,Sudan,Africa
+732,ESH,Western Sahara,Africa
+740,SUR,Suriname,Latin America and the Caribbean
+748,SWZ,Eswatini,Africa
+752,SWE,Sweden,Europe
+756,CHE,Switzerland,Europe
+760,SYR,Syrian Arab Republic,Asia
+762,TJK,Tajikistan,Asia
+764,THA,Thailand,Asia
+768,TGO,Togo,Africa
+772,TKL,Tokelau,Oceania
+776,TON,Tonga,Oceania
+780,TTO,Trinidad and Tobago,Latin America and the Caribbean
+784,ARE,United Arab Emirates,Asia
+788,TUN,Tunisia,Africa
+792,TUR,Turkiye,Asia
+795,TKM,Turkmenistan,Asia
+796,TCA,Turks and Caicos Islands,Latin America and the Caribbean
+798,TUV,Tuvalu,Oceania
+800,UGA,Uganda,Africa
+804,UKR,Ukraine,Europe
+807,MKD,North Macedonia,Europe
+818,EGY,Egypt,Africa
+826,GBR,United Kingdom,Europe
+831,GGY,Guernsey,Europe
+832,JEY,Jersey,Europe
+833,IMN,Isle of Man,Europe
+834,TZA,United Republic of Tanzania,Africa
+840,USA,United States of America,Northern America
+850,VIR,United States Virgin Islands,Latin America and the Caribbean
+854,BFA,Burkina Faso,Africa
+858,URY,Uruguay,Latin America and the Caribbean
+860,UZB,Uzbekistan,Asia
+862,VEN,Venezuela (Bolivarian Republic of),Latin America and the Caribbean
+876,WLF,Wallis and Futuna Islands,Oceania
+882,WSM,Samoa,Oceania
+887,YEM,Yemen,Asia
+894,ZMB,Zambia,Africa

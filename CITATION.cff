@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "Replication package: Empirical prediction intervals for tertiary enrollment forecasting across 149 education systems"
+type: software
+authors:
+  - family-names: Kulmagambetov
+    given-names: Adilzhan
+    orcid: https://orcid.org/0009-0008-8875-5390
+  - family-names: Tynykulova
+    given-names: Assemgul
+    orcid: https://orcid.org/0000-0002-4557-6869
+version: 1.0.0
+license: MIT
